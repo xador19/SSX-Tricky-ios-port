@@ -1,0 +1,11 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "SSX Tricky",
+  "project": "SSX Tricky for iPhone (based on OpenTrickyNX / OpenTricky)",
+  "system": "Xbox",
+  "type": "recomp",
+  "status": "playable",
+  "targets": ["iOS"],
+  "toolchain": "xboxrecomp",
+  "original": {"region": "USA"}
+}
